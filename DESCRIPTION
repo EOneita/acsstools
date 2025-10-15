@@ -1,11 +1,11 @@
 Package: acsstools
-Title: What the Package Does (One Line, Title Case)
+Title: Tools for Quantitative Conservation Social Science Work 
 Version: 0.0.0.9000
 Authors@R: 
-    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
-Description: What the package does (one paragraph).
-License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
-    license
+    person("Elizabeth", "Oneita Davis", , "eoneitadavis@gmail.com", role = c("aut", "cre"))
+Description: This package is intended to automate some common calculations when analyzing conservation social science datasets, particularly those related to human behavior. Common functions used in analysis include basic data cleaning, demographic tables, confidence intervals for prevalence estimates, and illustrative graphs. As these datasets are intended to understand behavior change, tools for impact evaluation purposes are also included.
+License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
+Suggests: roxygen2, devtools, tidyverse

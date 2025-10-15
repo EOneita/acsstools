@@ -1,0 +1,1 @@
+#Note: keeping dem_table and bind_dem_tables as separate functions for now, even though dem_summaries can combine both into one function
